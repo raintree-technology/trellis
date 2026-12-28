@@ -126,10 +126,7 @@ governed requirements, [DocPull](https://github.com/raintree-technology/docpull)
 acquires evidence, [HIG Doctor](https://github.com/raintree-technology/hig-doctor)
 audits interfaces, and [PolicyStrata](https://github.com/raintree-technology/policystrata)
 tests cross-layer policy behavior. See the
-[Raintree open-source portfolio](https://raintree.technology/portfolio#open-source).
-
-Raintree also builds [BetterOff](https://betteroff.finance/github), which keeps a household's
-spending, investments, assets, debts, and net worth in one current record.
+[Raintree open-source portfolio](https://raintree.technology/tools).
 
 ## Project policies
 
