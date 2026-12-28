@@ -1,7 +1,7 @@
 {
   "name": "@raintree-technology/trellis",
   "version": "0.3.2",
-  "description": "Anti-slop Biome policy for Raintree Technology projects",
+  "description": "Shared Biome checks and deterministic JSON fix lists for risky shortcuts, security footguns, and structural debt.",
   "author": "Raintree Technology",
   "license": "MIT",
   "keywords": [
